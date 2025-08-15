@@ -1,0 +1,21 @@
+page {
+	background-color: #000;
+	color: #fff;
+	font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Fira Sans", "Droid Sans", "Helvetica Neue", sans-serif;
+}
+
+.btn {
+	background: #1f2937;
+	color: #fff;
+	border-radius: 8rpx;
+	padding: 16rpx 24rpx;
+	text-align: center;
+}
+
+.btn-primary {
+	background: #16a34a;
+}
+
+.btn-secondary {
+	background: #374151;
+}
